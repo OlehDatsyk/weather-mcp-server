@@ -1,5 +1,11 @@
 # weather-mcp-server
 
+> **Live demo:** [weather-mcp-server-dnbc.onrender.com](https://weather-mcp-server-dnbc.onrender.com) · **Repository:** [OlehDatsyk/weather-mcp-server](https://github.com/OlehDatsyk/weather-mcp-server)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+>
+> This is an MCP server, not a web page: connect an MCP client to `https://weather-mcp-server-dnbc.onrender.com/mcp` (Streamable HTTP). The bare address returns 404 by design.
+
 A production-ready **Model Context Protocol (MCP) server** that provides
 weather-related **tools**, **resources**, and **prompts** to any
 MCP-compatible client (Claude Desktop, the MCP Inspector, or a custom
