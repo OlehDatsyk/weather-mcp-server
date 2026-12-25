@@ -499,6 +499,8 @@ Test suite layout:
 You can also run tests directly from VS Code's **Testing** sidebar (the
 beaker icon), thanks to the pytest configuration in `.vscode/settings.json`.
 
+GitHub Actions runs the suite on every push to `main` and every pull request.
+
 ---
 
 ## Troubleshooting
